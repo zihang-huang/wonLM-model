@@ -1,0 +1,17 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "wonlm.moc3",
+		"Textures": [
+			"wonlm.1024/texture_00.png"
+		],
+		"DisplayInfo": "wonlm.cdi3.json"
+	},
+	"Groups": [
+		{
+			"Target": "Parameter",
+			"Name": "EyeBlink",
+			"Ids": []
+		}
+	]
+}

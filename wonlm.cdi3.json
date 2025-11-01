@@ -1,0 +1,100 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "Param7",
+			"GroupId": "ParamGroup",
+			"Name": "EyeBall L X"
+		},
+		{
+			"Id": "Param8",
+			"GroupId": "ParamGroup",
+			"Name": "EyeBall L Y"
+		},
+		{
+			"Id": "Param",
+			"GroupId": "ParamGroup",
+			"Name": "BrowL Y"
+		},
+		{
+			"Id": "Param2",
+			"GroupId": "ParamGroup",
+			"Name": "BrowL ANG"
+		},
+		{
+			"Id": "Param5",
+			"GroupId": "ParamGroup",
+			"Name": "EyeL Close Op"
+		},
+		{
+			"Id": "Param3",
+			"GroupId": "ParamGroup",
+			"Name": "BrowR Y"
+		},
+		{
+			"Id": "Param4",
+			"GroupId": "ParamGroup",
+			"Name": "BrowR ANG"
+		},
+		{
+			"Id": "Param6",
+			"GroupId": "ParamGroup",
+			"Name": "EyeR Close Op"
+		},
+		{
+			"Id": "Param9",
+			"GroupId": "",
+			"Name": "Mouth Sad Happy"
+		},
+		{
+			"Id": "Param10",
+			"GroupId": "",
+			"Name": "Mouse Close Op"
+		},
+		{
+			"Id": "Param11",
+			"GroupId": "",
+			"Name": "Head X"
+		},
+		{
+			"Id": "Param12",
+			"GroupId": "",
+			"Name": "Head Y"
+		}
+	],
+	"ParameterGroups": [
+		{
+			"Id": "ParamGroup",
+			"GroupId": "",
+			"Name": "Folder 1"
+		}
+	],
+	"Parts": [
+		{
+			"Id": "Mouth",
+			"Name": "Mouth"
+		},
+		{
+			"Id": "Eye",
+			"Name": "Eye"
+		},
+		{
+			"Id": "Veg",
+			"Name": "Veg"
+		},
+		{
+			"Id": "Body",
+			"Name": "Body"
+		}
+	],
+	"CombinedParameters": [
+		[
+			"Param7",
+			"Param8"
+		],
+		[
+			"Param9",
+			"Param10"
+		]
+	]
+}
